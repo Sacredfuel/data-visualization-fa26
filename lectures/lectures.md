@@ -28,6 +28,7 @@ This page lists the lecture notebooks.
 - [Lecture 21-2](lecture21)
 - [Lecture 22](https://observablehq.com/@data-viz70/lecture-22)
 - [Lecture 23](https://observablehq.com/@data-viz70/lecture-23)
+- [Lecture 24](https://observablehq.com/@data-viz70/lecture-24)
 <!--
 - [Lecture 11](https://observablehq.com/d/20335793c5a72f28)
 - [Lecture 12](https://observablehq.com/d/74bb73308d7d7eba)
